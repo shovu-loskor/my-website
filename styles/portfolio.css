@@ -18,7 +18,7 @@
     border: none;
     padding: 18px 35px;
     border-radius: 5px;
-    font: 20px;
+    font-size: 20px;
     font-weight: bold;
     color: white;
     cursor: pointer;
@@ -92,7 +92,7 @@ nav menu a {
 }
 #banner .banner-contant h2{
     font-size: 45px;
-    font-weight: 600px;
+    font-weight: 600;
     color: #474747;
     margin-bottom: 5px;
 }
@@ -193,7 +193,8 @@ margin-bottom: 30px;
 }
 .resume-card{
     max-width: 511px;
-    margin-right: 47px;
+    /* margin-right: 47px; */
+    min-height: 230px;
 
 }
  
